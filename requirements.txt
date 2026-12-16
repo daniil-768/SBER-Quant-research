@@ -1,0 +1,6 @@
+requests
+apimoex
+pandas
+numpy
+matplotlib
+jupyterlab

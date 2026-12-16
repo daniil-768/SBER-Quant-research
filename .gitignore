@@ -1,8 +1,28 @@
-.ipynb_checkpoints/
+# Python cache
 __pycache__/
 *.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environment
 .venv/
+
+# Environment variables
 .env
+
+# SSL certificates
+certs/
+*.pem
+*.cer
+*.key
+
+# Research datasets
+*.csv
+
+# Testing cache
 .pytest_cache/
+
+# Operating system files
 .DS_Store
 Thumbs.db
