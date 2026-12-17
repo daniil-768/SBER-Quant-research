@@ -67,6 +67,36 @@ The research is divided into several stages:
 - Requests
 - APIMOEX
 
+## SSL Certificate Configuration
+
+Access to the MOEX ISS API may require Russian Trusted CA certificates.
+
+For security reasons, certificates are not included in this repository and must be obtained from an official trusted source.
+
+### Configuration
+
+1. Download the required root and intermediate CA certificates.
+2. Create a local `certs/` directory in the project root.
+3. Combine the required PEM-formatted certificates into `moex_ca.pem`.
+4. Place the resulting file at `certs/moex_ca.pem`.
+5. Run `01_data_collection.ipynb`.
+
+### Security Principles
+
+- SSL certificate verification remains enabled.
+- Certificates are not installed in the operating system.
+- Custom certificates are used exclusively for the configured MOEX API session.
+- Local certificate files are excluded from version control.
+- Disabling SSL verification is not recommended.
+
+## Development Environment
+
+- Python: 3.11.9
+- IDE: Visual Studio Code
+- Environment: Python venv
+- Research interface: Jupyter Notebook
+- Version control: Git
+
 ## Project Status
 
 In development.

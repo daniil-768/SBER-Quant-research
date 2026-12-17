@@ -1,6 +1,26 @@
+# Core dependencies
+numpy
+pandas
+scipy
+
+# Data visualization
+matplotlib
+
+# MOEX market data
 requests
 apimoex
-pandas
-numpy
-matplotlib
-jupyterlab
+
+# SSL certificate verification
+certifi
+
+# Jupyter environment
+jupyter
+ipykernel
+
+# Testing
+pytest
+
+# Additional requirements:
+# MOEX API may require Russian Trusted CA certificates.
+# Certificates must be configured locally.
+# See README.md for SSL configuration instructions.
